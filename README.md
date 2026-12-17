@@ -18,6 +18,6 @@ freeze everything while being able to move nothing.
   address claiming otherwise is not VAULTYOON.
 
 Code, proof, and honest limits live in
-**[vaultyoon-core](https://github.com/vaultyoon/vaultyoon-core)**.
+**[vaultyoon-core](https://github.com/vaultyoonlabs/vaultyoon-core)**.
 
 Live and planned, never blurred.
